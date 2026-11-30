@@ -50,11 +50,10 @@ Unlike existing UAV localization datasets, UAVLoc focuses on **distribution-shif
 
 ## 📂 Dataset (Demo Version)
 
-The released dataset is a **small-scale subset** of UAVLoc for reproducibility verification.
+Download UAVLoc from [Hugging Face](https://huggingface.co/datasets/UAVLoc/UAVLoc). Moreover, a **small-scale subset** of UAVLoc can be find in UAVLoc_demo.
 
 ### Statistics
 - Scenes: 4 
-- Frames/Scene: 100 (subset of full dataset)
 - Trajectories: multiple irregular UAV flights
 - Sensor modality: LiDAR point clouds -- point_clouds/
 - Ground truth: 6-DoF poses -- LiDAR-pose.txt
