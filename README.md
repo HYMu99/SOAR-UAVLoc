@@ -50,7 +50,7 @@ Unlike existing UAV localization datasets, UAVLoc focuses on **distribution-shif
 
 ## 📂 Dataset (Demo Version)
 
-Download UAVLoc from [Hugging Face](https://huggingface.co/datasets/UAVLoc/UAVLoc). Moreover, a **small-scale subset** of UAVLoc can be find in UAVLoc_demo.
+Download UAVLoc and its meshs from [Hugging Face](https://huggingface.co/datasets/UAVLoc/UAVLoc). Moreover, a **small-scale subset** of UAVLoc can be find in UAVLoc_demo.
 
 ### Statistics
 - Scenes: 4 
@@ -58,16 +58,15 @@ Download UAVLoc from [Hugging Face](https://huggingface.co/datasets/UAVLoc/UAVLo
 - Sensor modality: LiDAR point clouds -- point_clouds/
 - Ground truth: 6-DoF poses -- LiDAR-pose.txt
 
----
-
-
-
-## 📁 Dataset Structure
-
 The dataset follows the structure below:
 
 ```bash
-UAVLoc_demo/
+UAVLoc/
+└── mesh/
+    ├── Lab/
+    └── Road/
+    └── Town/
+    └── Campus/
 └── Lab_01/
 └── Lab_02/
     ├── point_clouds/   # LiDAR scans (.ply)
