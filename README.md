@@ -48,7 +48,7 @@ Unlike existing UAV localization datasets, UAVLoc focuses on **distribution-shif
 
 ---
 
-## 📂 Dataset (Demo Version)
+## 📂 Dataset
 
 Download UAVLoc and its meshs from [Hugging Face](https://huggingface.co/datasets/UAVLoc/UAVLoc). Moreover, a **small-scale subset** of UAVLoc can be find in UAVLoc_demo.
 
