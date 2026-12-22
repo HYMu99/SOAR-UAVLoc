@@ -1,6 +1,6 @@
 # SOAR: Regression-based LiDAR Relocalization for UAVs
 
-**NeurIPS 2026** | [📄 Paper](https://openreview.net/pdf?id=cdxdVJjpkZ) | [📄 arXiv](https://arxiv.org/abs/2602.13267) | [🖼️ Poster](https://nips.cc/media/PosterPDFs/NeurIPS%202026/151153.png?t=1795079717.8274922) | [📂 Dataset](https://huggingface.co/datasets/UAVLoc/UAVLoc)
+**NeurIPS 2026** | [📄 Paper](https://openreview.net/pdf?id=cdxdVJjpkZ) | [📂 Dataset](https://huggingface.co/datasets/UAVLoc/UAVLoc)
 
 SOAR is a robust LiDAR-based relocalization framework specifically designed for UAVs under challenging aerial conditions. It introduces **Coordinate-Independent Point Cloud Serialization (CIPCS)** to reduce sensitivity to global transformations and **Locality-Preserving Sliding Window Attention (LoSWAtt)** to capture discriminative local geometric structures under large yaw rotations, altitude variations, and irregular flight trajectories. We further introduce **UAVLoc**, a large-scale real-world UAV LiDAR relocalization dataset with diverse scenes and challenging flight trajectories. Extensive experiments on UAVScenes and UAVLoc demonstrate that SOAR consistently outperforms existing LiDAR relocalization methods.
 
@@ -144,5 +144,24 @@ To validate the accuracy of the ground truth, we utilized a tape measure and a s
 ⚠️ License & Anonymity
 
 This work adheres to strict ethical and legal standards for geospatial data. UAVLoc was collected under formal approval; we will release it with (1) Licensing: The dataset is released under CC BY-NC-SA 4.0, while the source code follows the Apache 2.0 License. (2) Compliance: Data collection was conducted in compliance with local aviation and surveying regulations. All UAV operations were restricted to authorized altitudes and public areas. (3) Privacy: We have implemented a rigorous sanitization pipeline to redact sensitive information, such as random offset of coordinates and to reduce the risk of identifying sensitive infrastructure. (4) Governance: For any compliance inquiries or takedown requests, please contact the corresponding author. We maintain a permanent maintenance policy to respond to such requests promptly.
+
+---
+
+📊 Citation
+
+If you use UAVLoc in your research, please cite:
+
+```bash
+@article{mu2026soar,
+  title   = {SOAR: Regression-based LiDAR Relocalization for UAVs},
+  author  = {Mu, Hengyu and Wu, Jianshi and Guo, Yuxin and
+             Lin, XianLian and Hu, Qingyong and Ao, Sheng and
+             Wen, Chenglu and Wang, Cheng},
+  journal = {arXiv preprint arXiv:2602.13267},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2602.13267},
+  url     = {https://arxiv.org/abs/2602.13267}
+}
+```
 
 ---
